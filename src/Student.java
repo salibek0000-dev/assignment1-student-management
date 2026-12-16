@@ -1,6 +1,6 @@
 import java.util.Locale;
 
-public class Student {
+public final class Student {
     private String name;
     private String id;
     private String major;
