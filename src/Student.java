@@ -85,7 +85,7 @@ public final class Student {
 
     @Override
     public String toString() {
-        return String.format(Locale.ROOT, "%s | %-15s | %-19s | GPA %.2f | %d credits%s",
+        return String.format(Locale.ROOT, "%s | %-15s | %-20s | GPA %.2f | %d credits%s",
                 id, name, major, gpa, credits, isHonors() ? " | Honors" : "");
     }
 }
